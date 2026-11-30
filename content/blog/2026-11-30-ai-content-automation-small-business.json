@@ -1,0 +1,139 @@
+{
+  "slug": "2026-11-30-ai-content-automation-small-business",
+  "kind": "guide",
+  "topic": "AI content automation for small business",
+  "title": "How AI content automation works for a small business",
+  "description": "What a daily AI content system looks like for a small business, from picking a topic to a published post and social caption, plus one step to try this week.",
+  "date": "2026-11-30T14:40:51.321Z",
+  "tags": [
+    "AI content automation",
+    "Small business marketing",
+    "SEO",
+    "Content strategy"
+  ],
+  "imageAlt": "A laptop showing a blog post layout and a phone showing a social media post preview on an optician shop counter beside a tray of eyeglass frames.",
+  "imagePrompt": "Realistic photo inside a small independent optician shop in the morning. In sharp foreground on a glass counter beside a tray of eyeglass frames, an open laptop shows a blog post layout with image blocks, and a phone beside it shows a social post preview with coloured cards. Soft daylight, owner softly blurred in background.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "AI content automation for a small business means a system that picks a topic, drafts an article, adds an image, publishes it to your website and writes a matching social caption, on a schedule, with little daily effort from you. You set the rules once: who you're writing for, what you're allowed to say, how you sound. The software does the repetitive work every morning."
+    },
+    {
+      "type": "p",
+      "text": "Done well, it gives a busy owner something they rarely manage alone: a steady stream of useful, on-brand posts that help people find you on Google and keep your social channels alive. Done badly, it fills your site with bland filler nobody reads. The difference is almost entirely in how the system is set up."
+    },
+    {
+      "type": "h2",
+      "text": "What a daily AI content system looks like from start to finish"
+    },
+    {
+      "type": "p",
+      "text": "Picture a small physiotherapy clinic in Al Barsha. At 6am, before anyone arrives, a script picks today's topic from a list. By 7am a post on desk posture for people who work from home is live on the clinic's site, with an illustration, a meta description and a short caption shared to its social channel. Nobody at the clinic touched a keyboard."
+    },
+    {
+      "type": "p",
+      "text": "Under the hood it's a chain of small jobs, each handled by a different tool. None of them is clever on its own. The value comes from linking them so nothing waits for you."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Topic bank: a list of 50 to 100 questions your customers actually ask, grouped by service. The system takes the next unused one each day.",
+        "Brief: the topic is wrapped in fixed instructions covering your audience, tone, words to avoid, services to mention and a call to action.",
+        "Draft: a language model writes the article, usually 600 to 1,000 words, with clear headings and a short FAQ.",
+        "Checks: automated rules catch obvious problems like wrong length, banned claims, missing links or a topic that repeats an older post.",
+        "Image: an image model creates an illustration in a consistent style, compressed so it doesn't slow the page down.",
+        "Publish: the post goes to your website through its CMS, with title, URL and meta description already filled in.",
+        "Share: a shorter caption is written for each channel and posted with a link back to the full article.",
+        "Log: every run is recorded, so you can see what went out and spot anything that broke."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice that writing is only one step out of eight. Most people think of AI content as \"ChatGPT writes a blog post\". The time saving really comes from the boring parts around it: formatting, images, uploading, captions and remembering to do it at all."
+    },
+    {
+      "type": "h2",
+      "text": "How much should a human check AI-written content?"
+    },
+    {
+      "type": "p",
+      "text": "More at the start, less later. For the first two or three weeks, read every post before or right after it goes live. You'll spot patterns quickly: a phrase it overuses, a claim you'd never make, a service it describes slightly wrong. Each one becomes a new rule in the brief, and the drafts get noticeably better."
+    },
+    {
+      "type": "p",
+      "text": "Some businesses should keep a human gate permanently. A clinic shouldn't let software publish health advice unchecked, and a two-person real-estate team shouldn't let it quote prices or rental yields. In those cases the system drafts and queues, and someone approves with one tap. That still removes most of the work."
+    },
+    {
+      "type": "p",
+      "text": "Be honest about what AI is bad at. It doesn't know your opening hours changed, that you've stopped offering a service, or what a customer told you last Tuesday. Keep the topic bank grounded in your real business and feed it real facts, or the content slowly drifts into generic advice that could belong to anyone."
+    },
+    {
+      "type": "h2",
+      "text": "A real example from a Dubai therapy practice"
+    },
+    {
+      "type": "p",
+      "text": "One of our projects shows how this works for a very small business. [Rahil Therapy](https://www.f21studio.com/work/rahil-therapy) is a Dubai-based psychotherapist who works with Persian-speaking clients. We built her a daily AI pipeline that writes, illustrates, publishes and shares one article to Telegram every morning."
+    },
+    {
+      "type": "p",
+      "text": "Before any of that, we rebuilt the website as a fast right-to-left Persian site with clear service pages. Page weight dropped from 33MB to 4.7MB. Largest Contentful Paint, roughly the time it takes the main content to appear, went from over 5.2 seconds to 2.6. The PageSpeed SEO score rose from about 62 to 92, and we set up her Google Business Profile as a service-area business."
+    },
+    {
+      "type": "p",
+      "text": "That order matters. Publishing an article a day onto a slow, confusing site wastes the effort, because visitors leave before reading. Fix the foundations first, then automate. The Telegram choice matters too: the posts go where her audience already spends time, rather than chasing every platform at once."
+    },
+    {
+      "type": "h2",
+      "text": "Is AI content automation worth it for a small business?"
+    },
+    {
+      "type": "p",
+      "text": "For many, yes, if three things are true. Your customers search for answers before they buy. You have more questions to answer than time to write. And you're willing to spend a few hours setting the rules properly instead of hoping the defaults will do."
+    },
+    {
+      "type": "p",
+      "text": "It's less useful if your business runs almost entirely on walk-ins and word of mouth. A bakery in Toronto probably gets more from good photos and an up-to-date Google profile than from a daily blog. A dental clinic in Dubai Marina with twenty treatments and a hundred common patient questions is a much better fit."
+    },
+    {
+      "type": "p",
+      "text": "In our experience the running costs of the AI models are usually modest. The real investment is the setup, plus the occasional fix when a platform changes how it accepts posts. If you'd rather not wire it all together yourself, that's the work our [AI content automation](https://www.f21studio.com/services/ai-content-automation) service covers, from topic bank to social sharing."
+    },
+    {
+      "type": "h2",
+      "text": "The simplest first step this week"
+    },
+    {
+      "type": "p",
+      "text": "Open a note on your phone and write down 30 questions customers have asked you in the past month, by phone, on WhatsApp or at the counter. Don't polish them. That list is your topic bank, and it's the one part no AI can invent for you. Once you have it, everything else is plumbing."
+    }
+  ],
+  "takeaways": [
+    "A daily AI content system picks a topic, drafts, illustrates, publishes and shares a post on a schedule, using rules you set once.",
+    "Humans still matter: read every post for the first few weeks, and keep an approval step for medical, legal or pricing content.",
+    "Fix a slow or confusing website before you automate, or the daily posts land on foundations that waste them."
+  ],
+  "faq": [
+    {
+      "q": "Will Google penalise AI-written content?",
+      "a": "Google's public guidance focuses on whether content is helpful and original, not on whether AI helped write it. The real risk is mass-producing thin, repetitive pages, so keep topics grounded in real customer questions and review early posts."
+    },
+    {
+      "q": "How often should a small business publish blog posts?",
+      "a": "Consistency matters more than volume. Daily works if you have enough genuine questions to answer, but two or three solid posts a week is plenty for most small businesses."
+    },
+    {
+      "q": "Can AI content automation write in Arabic or other languages?",
+      "a": "Yes, current models write well in Arabic, Persian, French and many other languages, and our Rahil Therapy pipeline publishes in Persian. Right-to-left languages need a website built to support them, and a native speaker should review the first batch of posts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "F21 Studio case study: rahil therapy",
+      "publisher": "F21 Studio",
+      "url": "https://www.f21studio.com/work/rahil-therapy"
+    }
+  ],
+  "image": "/blog/2026-11-30-ai-content-automation-small-business-mx3dmng9.jpg"
+}
