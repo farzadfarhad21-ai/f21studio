@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
@@ -127,6 +128,20 @@ function Demo({ p, active }: { p: Project; active: boolean }) {
               {i < 4 && <span className="text-[#3f3f3f]">→</span>}
             </span>
           ))}
+        </div>
+      );
+    case "sohrab-beheshti":
+      return (
+        <div className="flex items-end gap-2">
+          {[1, 2, 3, 4].map((k, i) => (
+            <div key={k}
+              className={`relative w-12 h-16 rounded-sm overflow-hidden border transition-all duration-700 ${
+                n % 4 === i ? "border-[#cc9d6e] -translate-y-1 opacity-100" : "border-white/5 opacity-40"
+              }`}>
+              <Image src={`/work/sohrab-beheshti/thumb-${k}.jpg`} alt="" fill sizes="48px" className="object-cover" />
+            </div>
+          ))}
+          <span className="ml-2 font-mono text-[10px] text-[#cc9d6e]">FA · EN</span>
         </div>
       );
     case "research-workspace":

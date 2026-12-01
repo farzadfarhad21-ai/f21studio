@@ -91,6 +91,74 @@ export const projects: Project[] = [
     services: ["cinematic-websites", "custom-ai-agents", "seo-growth-setup", "ai-growth-system"],
   },
   {
+    slug: "sohrab-beheshti",
+    name: "Sohrab Beheshti",
+    category: "Artist Brand · Portfolio Website · Client",
+    tagline:
+      "A personal brand and bilingual portfolio for a master nastaliq calligrapher, with light that moves across his relief works and a panel he runs himself.",
+    color: "#cc9d6e",
+    status: "Live client",
+    href: "https://sohrabbeheshti.com",
+    log: "New work published from the artist's panel · sohrabbeheshti.com",
+    size: "wide",
+    metrics: [
+      { label: "Languages", value: "FA / EN" },
+      { label: "Logo", value: "From his signature" },
+      { label: "Self-managed", value: "Works + texts" },
+      { label: "Enquiries", value: "WhatsApp, per work" },
+    ],
+    challenge:
+      "Sohrab Beheshti is a Tehran calligrapher with the top grade in nastaliq, working in ink, acrylic, texture and copper relief. His work only lived on Instagram. He needed a brand built on his own name and a portfolio that felt as calm and weighty as the pieces, which he could keep updated himself, in Persian and English.",
+    solution: [
+      "Turned his own signature into the brand: vectorised from his approved stamp, used as a circular seal that writes itself in on load, and as a compact mark in the header, footer and favicon.",
+      "Designed a deliberately simple site after his feedback: name, works, about and contact. One special museum-style frame for the featured piece and quiet frames for the rest, in an approved patinated-bronze palette of smoky green and copper.",
+      "Built a raking-light effect in WebGL: the pointer moves a light across the relief and textured works, so the copper and plaster read the way they do on a wall.",
+      "Every work opens its own page with its description, details and a second image, plus a WhatsApp enquiry button that pre-fills a message naming that exact piece.",
+      "Full Persian and English versions with right-to-left layout, one-tap switching and search engines told about both.",
+      "A private Persian admin panel so the artist adds works, uploads photos from his phone (resized automatically), writes bilingual descriptions, reorders the gallery and edits his about and contact text, all live within a minute.",
+      "Registered and connected sohrabbeheshti.com, set up studio@sohrabbeheshti.com forwarding to his inbox, and added SEO metadata, structured data and a sitemap.",
+    ],
+    results: [
+      "A recognisable brand drawn directly from the artist's own hand, used consistently across the site.",
+      "A live bilingual portfolio at sohrabbeheshti.com that he updates without a developer.",
+      "Every enquiry arrives on WhatsApp already naming the work the visitor is asking about.",
+    ],
+    stack: ["Static HTML", "WebGL", "Vercel Functions", "Vercel Blob", "FA / EN (RTL)", "Schema.org", "Namecheap DNS"],
+    services: ["cinematic-websites", "seo-growth-setup"],
+    gallery: [
+      {
+        src: "/work/sohrab-beheshti/hero.jpg", width: 1600, height: 1000,
+        alt: "Sohrab Beheshti homepage: copper relief work in a museum frame next to the circular signature seal on a smoky green background",
+        caption: "The homepage: the featured work in its museum frame, with light that follows the pointer across the relief, next to the signature seal.",
+      },
+      {
+        src: "/work/sohrab-beheshti/gallery.jpg", width: 1600, height: 1000,
+        alt: "Gallery of four works in simple frames: copper relief, earth-toned calligraphy, ink practice sheet and pink and green painting",
+        caption: "The gallery. Each work opens its own page; order and content come from the artist's panel.",
+      },
+      {
+        src: "/work/sohrab-beheshti/work-page.jpg", width: 1600, height: 1000,
+        alt: "A single work page with the artwork, its description, details and a WhatsApp enquiry link",
+        caption: "A work page: description, technique, size and year, a second image, and an enquiry that opens WhatsApp naming the piece.",
+      },
+      {
+        src: "/work/sohrab-beheshti/hero-en.jpg", width: 1600, height: 1000,
+        alt: "The same homepage in English, laid out left to right",
+        caption: "The English version, mirrored left to right, one tap away from the Persian site.",
+      },
+      {
+        src: "/work/sohrab-beheshti/about-contact.jpg", width: 1600, height: 1140,
+        alt: "About section with biography and facts, and contact section with WhatsApp, Instagram and email",
+        caption: "About and contact. The artist edits this text himself in both languages.",
+      },
+      {
+        src: "/work/sohrab-beheshti/mobile.jpg", width: 416, height: 900,
+        alt: "Sohrab Beheshti homepage on a phone",
+        caption: "On mobile, the seal, name and featured work lead the page.",
+      },
+    ],
+  },
+  {
     slug: "khodro-dubai",
     name: "Khodro Dubai",
     category: "AI Growth System · Automotive",
