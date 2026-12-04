@@ -1,0 +1,148 @@
+{
+  "slug": "2026-12-04-rank-new-website-google-first-90-days",
+  "kind": "guide",
+  "topic": "how to rank a new website on Google",
+  "title": "How to rank a new website on Google, month by month",
+  "description": "A new site won't rank overnight. Here's what Google needs to trust a new business website, and exactly what to do in months one, two and three.",
+  "date": "2026-12-04T13:51:04.526Z",
+  "tags": [
+    "SEO",
+    "New website",
+    "Local SEO",
+    "Google Business Profile",
+    "AI search"
+  ],
+  "imageAlt": "A laptop showing a rising line chart on the counter of a small pet grooming salon, with the owner and a small dog blurred in the background.",
+  "imagePrompt": "Realistic photo inside a small pet grooming salon in late morning light. In sharp foreground on a counter beside a grooming brush and folded towel, a laptop shows a simple rising line chart and colourful cards. In soft focus behind, the owner smiles while a small fluffy dog sits on a grooming table.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "To rank a new website on Google, you need Google to do three things. It has to find your pages, understand what each one is about and trust you enough to show you. For a new business site, that means a technically clean site, one focused page per service and a verified Google Business Profile. Over the first three months you add a steady trickle of reviews, mentions and genuinely useful content."
+    },
+    {
+      "type": "p",
+      "text": "Be realistic about the timeline. In the first 90 days, a new site usually starts appearing for specific, local, longer searches like \"physiotherapist for back pain in JLT\". It competes for \"physiotherapist Dubai\" much later. That's normal, and it's where your first customers tend to come from anyway."
+    },
+    {
+      "type": "h2",
+      "text": "Why Google doesn't rank a brand-new site straight away"
+    },
+    {
+      "type": "p",
+      "text": "Picture a new physiotherapy clinic in JLT. The site looks great and went live on Monday. By Friday the owner is searching her own clinic name and finding nothing. Nothing is broken. Google simply hasn't met her yet."
+    },
+    {
+      "type": "p",
+      "text": "Google ranks pages it can crawl, understand and trust. A new domain has no history, no links pointing to it and no record of people clicking and staying. So Google tests it gently, showing it in small searches and watching what happens. Your job for the first three months is to give it clear, consistent reasons to show you more."
+    },
+    {
+      "type": "p",
+      "text": "AI assistants like ChatGPT, Gemini and Google's AI Overviews work in a similar way. They lean on what the web says about you. A business that's described clearly and consistently across sites tends to get mentioned more. Good SEO and good AI search visibility are mostly the same work."
+    },
+    {
+      "type": "h2",
+      "text": "What to do in month one: get found"
+    },
+    {
+      "type": "p",
+      "text": "Month one is plumbing. Nobody sees it, but if it's wrong, nothing else works."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Verify your site in Google Search Console and submit your sitemap. Most website builders create one automatically, often at /sitemap.xml.",
+        "Give every page a unique title and a short description that says what you do and where.",
+        "Check the site loads quickly on a phone. Test it on your own mobile data, not the office Wi-Fi.",
+        "Create or claim your Google Business Profile, pick the most accurate primary category and add real photos of your premises.",
+        "Use exactly the same business name, address and phone number on your site, your profile and your social pages.",
+        "Use the URL Inspection tool in Search Console to request indexing for your home page and main service pages."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Also check one boring setting that catches more people than you'd think. Some builders hide sites from search engines while they're being built. If a \"discourage search engines\" option or a noindex tag is still switched on, Google will politely stay away."
+    },
+    {
+      "type": "h2",
+      "text": "Month two: build pages that match what people search"
+    },
+    {
+      "type": "p",
+      "text": "Most new business sites have five pages: Home, About, Services, Gallery and Contact. That's fine for visitors, but it gives Google very little to work with. A single Services page listing eight treatments can't rank well for any of them."
+    },
+    {
+      "type": "p",
+      "text": "Give each main service its own page instead. A dental clinic in Dubai Marina might have separate pages for teeth whitening, Invisalign, emergency appointments and children's dentistry. Each page should answer what patients actually ask. What does it involve, how long does it take, who is it for and how do they book?"
+    },
+    {
+      "type": "p",
+      "text": "To find those questions, type your service into Google and look at the \"People also ask\" box and the suggestions at the bottom of the page. Then ask your front desk what customers phone about. Those questions are your content plan. They're also the exact phrasing AI assistants pick up when they answer."
+    },
+    {
+      "type": "p",
+      "text": "Write it in your own voice. AI tools are great for drafting and structuring, and we use them every day. But a page that repeats what everyone else says gives Google no reason to prefer you. Add the details only you know: your process, price ranges if you're comfortable sharing them, and photos of your real space and team."
+    },
+    {
+      "type": "h2",
+      "text": "Month three: earn trust beyond your own website"
+    },
+    {
+      "type": "p",
+      "text": "By now Google knows what you do. Month three is about showing that other people agree."
+    },
+    {
+      "type": "p",
+      "text": "For local businesses, reviews come first. Ask every happy customer, and make it easy by sending a direct link to your Google review form on WhatsApp or by email right after the visit. A steady handful every week looks more natural and more convincing than twenty in one day followed by silence."
+    },
+    {
+      "type": "p",
+      "text": "Next, get listed and mentioned in places that make sense. Think relevant local directories, your industry association, and suppliers or partners who might link to you. A local news site or community group may write about you if you do something worth covering. A two-person real-estate team in Toronto will get more from one link on a neighbourhood guide than from fifty random directories. Skip anyone selling links in bulk, because it's a quick way to earn the wrong kind of attention from Google."
+    },
+    {
+      "type": "p",
+      "text": "Keep posting to your Google Business Profile, weekly if you can manage it. Short updates, new photos and seasonal offers all count. They show Google, and customers, that the business is alive."
+    },
+    {
+      "type": "h2",
+      "text": "How do you know if your new website is working?"
+    },
+    {
+      "type": "p",
+      "text": "Open Search Console at the end of each month and check three numbers: pages indexed, impressions and clicks. In month one, you want your pages indexed. In month two, impressions should climb as Google tests you in more searches. By month three, you want clicks and, more importantly, enquiries."
+    },
+    {
+      "type": "p",
+      "text": "Don't panic over daily ranking swings. New sites bounce around a lot while Google works out where they belong. Watch the trend over weeks, and measure it in calls, bookings and messages, not your position for one vanity keyword."
+    },
+    {
+      "type": "p",
+      "text": "If the foundations feel like too much to juggle while running a business, this is the work our [SEO & AI Search Setup](https://www.f21studio.com/services/seo-growth-setup) covers. We handle the technical checks, page structure and profiles, set up once and done properly."
+    },
+    {
+      "type": "p",
+      "text": "The simplest first step this week is to open Google Search Console, add your site and submit your sitemap. It's free and takes about twenty minutes. From that moment, Google officially knows you exist. Everything else in this guide builds on it."
+    }
+  ],
+  "takeaways": [
+    "In month one, get Google to find and index your site through Search Console, a sitemap, a fast mobile site and a verified Google Business Profile.",
+    "In month two, give each main service its own page that answers the questions real customers ask.",
+    "In month three, earn trust outside your site with steady reviews and relevant local mentions, then judge progress by enquiries rather than daily rankings."
+  ],
+  "faq": [
+    {
+      "q": "How long does it take for a new website to show up on Google?",
+      "a": "Most new sites get indexed within a few days to a few weeks, and submitting a sitemap in Search Console usually speeds that up. Ranking well for competitive searches typically takes several months of consistent work."
+    },
+    {
+      "q": "Do I need to pay for Google Ads to rank organically?",
+      "a": "No. Ads and organic rankings are separate, and paying for ads doesn't improve your organic position. Ads can bring in traffic while your SEO builds, though."
+    },
+    {
+      "q": "Should I start a blog on a new business website?",
+      "a": "Get your service pages solid first. After that, a few genuinely useful articles that answer real customer questions can help, and one good post a month beats four thin ones."
+    }
+  ],
+  "sources": [],
+  "image": "/blog/2026-12-04-rank-new-website-google-first-90-days-mx91ly3p.jpg"
+}
