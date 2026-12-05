@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-05-customers-asking-gemini-holiday-shopping",
+  "kind": "news",
+  "title": "Your customers are asking Gemini what to buy this season",
+  "description": "Google says holiday Gemini use clusters around gifts, travel and recipe swaps. Here's what it means for your business and why AI shopping agents still stumble.",
+  "date": "2026-12-05T12:44:15.005Z",
+  "tags": [
+    "Gemini",
+    "Holiday shopping",
+    "AI search",
+    "Small business"
+  ],
+  "imageAlt": "A smartphone on a florist's workbench showing chat bubbles with gift, travel and price icons, with a florist arranging flowers in the background.",
+  "imagePrompt": "Realistic photo inside a small florist shop in soft afternoon light. In sharp foreground on a wooden workbench beside wrapped bouquets and a ribbon spool, a smartphone screen shows chat bubbles with simple gift box, plane and price tag icons. Blurred in the background, a florist arranges flowers. No readable text, no logos.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Google has shared a quick snapshot of what Americans have been asking its Gemini app this holiday season. It looked at aggregate, de-identified data from US English users who have Gemini Apps Activity switched on, covering 31 October to 29 November. Three themes stood out: gift ideas, travel planning and last-minute ingredient swaps in the kitchen. You can read the full roundup, with suggested prompts, on [Google's blog](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/)."
+    },
+    {
+      "type": "p",
+      "text": "None of that is surprising. The interesting part is how people are asking. They're not just typing \"gift ideas\". According to Google, they're spelling out who they're shopping for and how much they want to spend. Travellers want full itineraries and stops along a route. And during Thanksgiving week, 22 to 27 November, home cooks turned to Gemini the moment they realised mid-recipe that something was missing."
+    },
+    {
+      "type": "h2",
+      "text": "Why a post about gift prompts matters to your business"
+    },
+    {
+      "type": "p",
+      "text": "Picture a small florist in Dubai Hills. A customer opens Gemini and types something like \"a thoughtful gift for my sister-in-law who loves plants, mid-range budget\". The assistant replies with a short list of ideas. If the florist's website doesn't clearly say what they sell, who it suits and roughly what it costs, they're much harder to surface as an answer."
+    },
+    {
+      "type": "p",
+      "text": "That's the quiet shift happening here. Search used to hand you ten links and let you do the work. Now more people ask an assistant to do the shortlisting for them. Google's data is US only, so we wouldn't assume the exact patterns hold in the UAE, Canada or Europe. But the habit of asking an assistant to plan, not just find, is spreading everywhere."
+    },
+    {
+      "type": "p",
+      "text": "It goes well beyond gift shops. A boutique hotel in Ras Al Khaimah gains when someone asks for a weekend itinerary and the assistant has good information to work with. A specialty grocer in Toronto gains when a panicked cook asks what to use instead of something they've run out of. Google itself admits \"the holidays can be a lot to juggle\", and people are clearly handing some of that juggling to AI."
+    },
+    {
+      "type": "h2",
+      "text": "The other side: AI shopping agents still trip up"
+    },
+    {
+      "type": "p",
+      "text": "Before anyone gets carried away, there's a useful reality check from The Verge. In the run-up to the shopping season, tech companies launched consumer bots that can read your email, browse the web and, in theory, go through checkout on a retailer's site once you approve. Their reporter put one to the test, and the headline says it all: [the AI shopping agent failed them on Black Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)."
+    },
+    {
+      "type": "p",
+      "text": "Our view is simple. Asking an assistant for ideas and plans is genuinely useful today. Letting it take your card and finish the purchase on its own is still early and patchy. For a small business, that means you don't need to rebuild your checkout for bots this month. You do need your products and services described clearly enough that both a person and an assistant can understand them at a glance."
+    },
+    {
+      "type": "h2",
+      "text": "What you could try this week"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Ask Gemini or ChatGPT the questions your customers would ask, such as \"gift for a new homeowner in Abu Dhabi, mid-range budget\", and see whether businesses like yours appear.",
+        "Add a simple gift guide page grouped by recipient and price band, since those are the two details people are giving assistants.",
+        "Show real prices or price ranges on your product and service pages. An assistant can't match you to a budget it can't see.",
+        "If you're in hospitality or travel, publish a sample itinerary or a half-day route near you so there's something concrete to draw from.",
+        "Use Gemini behind the counter too. Let it draft your holiday hours post, a gift-card email or a note about menu substitutions, then edit it in your own voice."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "None of this needs a big budget. It's mostly about writing down clearly what you already know about your business. If you'd like a hand making your site easier for assistants to read and recommend, that's exactly what our [SEO & AI Search Setup](https://www.f21studio.com/services/seo-growth-setup) covers."
+    },
+    {
+      "type": "p",
+      "text": "The season is busy enough without chasing every new AI headline. Spend twenty minutes asking an assistant what your customers might ask, notice where you're missing, and fix one thing. That's a better use of a quiet December Saturday than worrying about robots doing everyone's shopping."
+    }
+  ],
+  "takeaways": [
+    "Google's data shows US Gemini users leaned on the app this season for gift ideas, travel itineraries and last-minute ingredient swaps.",
+    "People describe who they're buying for and what they want to spend, so clear prices and gift guides make your business easier for assistants to recommend.",
+    "AI agents that complete purchases for you are still unreliable, so focus on clear product information rather than rebuilding your checkout."
+  ],
+  "faq": [
+    {
+      "q": "How do I get my business recommended by Gemini or ChatGPT?",
+      "a": "Make your website clearly describe what you offer, who it's for and what it costs, ideally with prices or price ranges visible. Assistants pull from information they can find and understand, so clear, specific pages give you a better chance."
+    },
+    {
+      "q": "Should I set up my online shop for AI shopping agents now?",
+      "a": "Not urgently. Testing by The Verge suggests agents that complete purchases are still unreliable, so clear product information is a better investment for now than rebuilding checkout."
+    },
+    {
+      "q": "Does Google's Gemini holiday data apply to customers in the UAE or Canada?",
+      "a": "The data only covers US English users, so the exact trends may differ elsewhere. The broader habit of asking AI assistants to plan gifts and trips is worth preparing for wherever you trade."
+    }
+  ],
+  "sources": [
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "publisher": "The Verge",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    }
+  ],
+  "image": "/blog/2026-12-05-customers-asking-gemini-holiday-shopping-mxaeo3eg.jpg"
+}
