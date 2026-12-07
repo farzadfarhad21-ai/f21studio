@@ -1,0 +1,145 @@
+{
+  "slug": "2026-12-07-discovered-currently-not-indexed-fix",
+  "kind": "guide",
+  "topic": "Google says discovered currently not indexed",
+  "title": "Why Google says discovered but currently not indexed",
+  "description": "Google has found your pages but won't index them. What Discovered, currently not indexed really means, and the fixes that actually work for small sites.",
+  "date": "2026-12-07T14:21:14.282Z",
+  "tags": [
+    "SEO",
+    "Google Search Console",
+    "Indexing",
+    "Small business websites"
+  ],
+  "imageAlt": "An open laptop showing a simple grey and green bar chart on a tailor's cutting table, with a tape measure beside it and a tailor working in the background.",
+  "imagePrompt": "Realistic photo inside a small tailoring workshop in early evening light. In sharp foreground on a fabric-covered cutting table beside a tape measure and pins, an open laptop shows a simple bar chart with grey and green bars and a magnifying-glass icon. A tailor works softly blurred in the background near hanging garments.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "When Google Search Console says a page is \"Discovered, currently not indexed\", it means Google knows the page exists but hasn't crawled it yet. It found the address, usually in your sitemap or through a link, then put it on a waiting list. Nothing is broken and it isn't a penalty. Google has simply decided the page isn't a priority right now."
+    },
+    {
+      "type": "p",
+      "text": "On small business sites, that decision usually comes down to three things. The page has few or no internal links pointing to it, the site has lots of similar or thin pages that make Google cautious, or the server was slow when Google tried to visit. Fix those, and most stuck pages move into the index within a few weeks."
+    },
+    {
+      "type": "h2",
+      "text": "What does discovered currently not indexed actually mean?"
+    },
+    {
+      "type": "p",
+      "text": "Think of Google as a very busy visitor with a long list of addresses. \"Discovered\" means your address is on the list. \"Currently not indexed\" means the visitor hasn't knocked on the door yet, so Google hasn't read the page, judged it, or added it to search results."
+    },
+    {
+      "type": "p",
+      "text": "This is different from \"Crawled, currently not indexed\", which people often confuse it with. In that case Google did visit and read the page, then chose to leave it out. That usually points to a content quality or duplication problem on the page itself. With \"Discovered\", Google hasn't even looked, so the problem is about priority and signals around the page rather than the words on it."
+    },
+    {
+      "type": "p",
+      "text": "Google's own guidance mentions that it sometimes delays crawling when it expects your server might struggle. On big sites this gets called a crawl budget issue. Most small sites only have a few dozen pages, though, so for you it's rarely about volume. It's about Google not seeing enough reason to hurry."
+    },
+    {
+      "type": "h2",
+      "text": "Why Google skips pages on small websites"
+    },
+    {
+      "type": "p",
+      "text": "Take a dental clinic in Dubai Marina that adds a new page for teeth whitening. It goes into the sitemap, but nothing on the site links to it. No menu item, no mention on the homepage, no link from the general services page. To Google, a page the site itself doesn't point to looks like a page the owner doesn't care much about."
+    },
+    {
+      "type": "p",
+      "text": "That's the most common cause we see, but it's not the only one. These are the usual suspects:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Orphan pages that only exist in the sitemap, with no internal links from menus, the homepage or related pages.",
+        "Lots of near-identical pages, such as twenty location pages with the same text and only the area name swapped, or service pages copied from a template.",
+        "Online shop clutter: filter URLs, tag pages, empty categories and product variants that each get their own address.",
+        "Thin pages with a heading, a stock photo and two sentences, which train Google to expect little from your site.",
+        "Large batches of AI-written pages published at once, which can make Google slow down and wait to see whether the site is worth the effort.",
+        "Slow or unreliable hosting, which makes Google back off so it doesn't overload the server.",
+        "A brand-new domain with few links from elsewhere, so Google has little reason to trust it yet."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the pattern. Almost every cause is about signals. Google is guessing how valuable a page is before reading it, based on how your site links to it, what the rest of your site looks like, and how easily it can reach you."
+    },
+    {
+      "type": "h2",
+      "text": "How to fix discovered currently not indexed, step by step"
+    },
+    {
+      "type": "p",
+      "text": "You don't need to be technical for most of this. A two-person real-estate team in Toronto or a bakery in Jumeirah can work through it with their website login and a free Search Console account. Here's the order we'd tackle it in:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Open Search Console, go to Pages, and click on \"Discovered, currently not indexed\" to see the exact list of URLs.",
+        "Sort the list into pages you actually want in Google (services, key products, useful guides) and pages you don't (tags, filters, test pages, old drafts).",
+        "For pages you don't need, delete them, redirect them to a better page, or add a noindex tag, and remove them from your sitemap.",
+        "For pages you do need, add at least two or three internal links from strong pages, ideally your homepage, main menu or a related service page, using clear link text like \"teeth whitening in Dubai Marina\".",
+        "Make each important page genuinely useful: real prices or price ranges, your process, photos of your actual work, answers to the questions customers ask you on WhatsApp.",
+        "Merge near-duplicate pages. One solid page about property management across Dubai usually beats ten thin pages for each neighbourhood.",
+        "Check your site speed with Google's PageSpeed Insights, and if your server is slow or often times out, talk to your host or move to better hosting.",
+        "Once a page is improved and linked, use the URL Inspection tool and click Request Indexing. Do this for your most important pages only, as there's a daily limit."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A word on Request Indexing. It helps, but it isn't a magic button. If the page still has no internal links and sits among dozens of thin pages, Google may crawl it and then drop it into \"Crawled, currently not indexed\" instead. Fix the signals first, then ask."
+    },
+    {
+      "type": "p",
+      "text": "If you'd rather have someone set this up properly, including clean sitemaps, internal linking and making your site readable for AI search tools as well as Google, that's what our [SEO & AI Search Setup](https://www.f21studio.com/services/seo-growth-setup) covers."
+    },
+    {
+      "type": "h2",
+      "text": "When to wait and when to worry"
+    },
+    {
+      "type": "p",
+      "text": "Some patience is normal. A new page on a small site can sit in \"Discovered\" for days or a few weeks, especially if the site is young. Seeing this status on a fresh blog post isn't a crisis."
+    },
+    {
+      "type": "p",
+      "text": "It's also fine for some pages never to be indexed. Cart pages, login pages, thank-you pages and tag archives don't need to be in Google. A long list in this report isn't automatically bad if it's mostly junk you'd happily hide anyway."
+    },
+    {
+      "type": "p",
+      "text": "Worry when your money pages are stuck. If your main service pages, your contact page or your best-selling products have been in \"Discovered\" for more than a month, or if the number of stuck pages keeps growing while indexed pages stay flat, something in your site structure needs attention. That's the point where a proper review pays for itself, because those pages are the ones customers would actually find you through."
+    },
+    {
+      "type": "h2",
+      "text": "Your first step this week"
+    },
+    {
+      "type": "p",
+      "text": "Write down the five pages that bring you customers, then paste each one into Search Console's URL Inspection tool. If any show \"Discovered, currently not indexed\", add a clear link to it from your homepage today and request indexing. It takes about twenty minutes, and it fixes the most common cause on small sites."
+    }
+  ],
+  "takeaways": [
+    "Discovered, currently not indexed means Google knows your page exists but hasn't bothered to visit it yet, usually because it doesn't look important enough.",
+    "The fixes that work on small sites are strong internal links from your main pages, fewer thin or duplicate pages, and hosting that responds quickly.",
+    "Pick your five most important pages, check their status in Search Console, and link to any stuck ones from your homepage this week."
+  ],
+  "faq": [
+    {
+      "q": "How long does discovered currently not indexed usually last?",
+      "a": "For a new page on a healthy small site, often anywhere from a few days to a few weeks. If an important page is still stuck after a month, look at internal links, duplicate content and server speed rather than waiting longer."
+    },
+    {
+      "q": "Is discovered currently not indexed a Google penalty?",
+      "a": "No. It simply means Google hasn't got round to crawling the page yet. It's a priority signal, not a punishment, and it's usually fixable with better internal linking and fewer low-value pages."
+    },
+    {
+      "q": "Should I keep clicking Request Indexing until it works?",
+      "a": "Requesting once after you've improved and linked the page is enough. Repeated requests won't speed things up, and there's a daily limit, so save them for your most important pages."
+    }
+  ],
+  "sources": [],
+  "image": "/blog/2026-12-07-discovered-currently-not-indexed-fix-mxdd02ux.jpg"
+}
