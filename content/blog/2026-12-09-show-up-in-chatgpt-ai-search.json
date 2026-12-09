@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-09-show-up-in-chatgpt-ai-search",
+  "kind": "guide",
+  "topic": "how to show up in ChatGPT and AI search answers",
+  "title": "How to show up in ChatGPT and AI search answers",
+  "description": "Practical steps to get your small business mentioned and cited by ChatGPT, Google AI Overviews and other AI assistants, without tricks or jargon.",
+  "date": "2026-12-09T17:27:59.776Z",
+  "tags": [
+    "AI search",
+    "Local SEO",
+    "ChatGPT",
+    "Small business marketing"
+  ],
+  "imageAlt": "A physiotherapist holding a smartphone with a chat-style app showing coloured cards and a map pin, inside a small clinic with a treatment table in the background.",
+  "imagePrompt": "Realistic photo inside a small physiotherapy clinic in midday light. In sharp foreground, a therapist's hand holds a smartphone showing a chat-style app with coloured answer cards and a map pin icon, no readable text. Softly blurred background shows a treatment table, resistance bands and a window.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "To show up in ChatGPT and AI search answers, you need two things. First, a website that states plainly what you do, where you do it and who it's for, in pages an AI can read and quote. Second, other trusted places online that say the same thing about you: your Google Business Profile, reviews, directories, local press and industry sites."
+    },
+    {
+      "type": "p",
+      "text": "There's no secret button or paid listing inside ChatGPT. AI assistants mostly pull from the same web that search engines index, then pick the sources that answer the question clearly and agree with each other. Good, honest SEO is still the foundation. AI search just rewards clarity even more."
+    },
+    {
+      "type": "h2",
+      "text": "How do AI assistants decide which businesses to mention?"
+    },
+    {
+      "type": "p",
+      "text": "Picture someone typing \"best paediatric dentist in Dubai Marina that takes insurance\" into ChatGPT. The assistant runs a search behind the scenes, reads a handful of pages, and builds an answer. If your clinic's site says \"paediatric dentistry, Dubai Marina, insurance accepted\" in plain words, you're a candidate. If it says \"Your smile, our passion\" and little else, you're invisible."
+    },
+    {
+      "type": "p",
+      "text": "Different tools lean on different sources. Google's AI Overviews draw on Google's own index. ChatGPT's search features rely on search indexes, including Bing's, plus OpenAI's own crawler. Perplexity crawls the web and cites links openly. The common thread is simple: they all need to find you, read you, and trust you."
+    },
+    {
+      "type": "p",
+      "text": "Trust here mostly means agreement. When your website, your Google profile, a few directories and a handful of reviews all describe you the same way, the AI has confidence. When they contradict each other, it tends to mention someone else."
+    },
+    {
+      "type": "h2",
+      "text": "Make your website easy for AI to read and quote"
+    },
+    {
+      "type": "p",
+      "text": "We see the same pattern on almost every small business site we audit. Lovely photos, vague headlines, and the actual services buried in one long page. AI assistants quote sentences, not vibes. Give them sentences worth quoting."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Write one page per main service, with a heading that names the service and the area, like \"Teeth whitening in Dubai Marina\" or \"Wedding cakes in Toronto\".",
+        "Open each page with two or three sentences that answer the obvious question directly: what it is, who it's for, roughly what it costs or how long it takes.",
+        "Add a short FAQ to key pages using the real questions customers ask you on WhatsApp or the phone.",
+        "Put your business name, address, phone number and opening hours as plain text on the site, not only inside an image or a map.",
+        "Add structured data (LocalBusiness schema) so search engines can read your details reliably. Your web developer or SEO setup should handle this.",
+        "Check your robots.txt isn't blocking search crawlers. If you want to appear in ChatGPT search, don't block OAI-SearchBot. Blocking GPTBot, which is used for training, is a separate choice.",
+        "Make sure the site loads quickly on a phone and isn't built entirely in a way that hides text from crawlers."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One honest caveat. Writing a hundred thin AI-generated blog posts won't help. Assistants favour pages that are specific and useful. Five strong service pages will do more than fifty generic articles about \"top tips for healthy teeth\"."
+    },
+    {
+      "type": "h2",
+      "text": "Get your business details consistent everywhere"
+    },
+    {
+      "type": "p",
+      "text": "A two-person real-estate team we spoke with had three different phone numbers online, two old office addresses and a company name spelled two ways. Humans can work that out. AI systems often can't, so they play it safe and skip you."
+    },
+    {
+      "type": "p",
+      "text": "Pick one exact version of your name, address and phone number, then make it match everywhere. Start with your Google Business Profile, because it feeds Google's AI answers directly. Then claim Bing Places for Business, which many owners forget, even though Bing's index matters for some AI tools. After that, check Apple Maps, Facebook, Instagram, and any industry directories you're listed on."
+    },
+    {
+      "type": "p",
+      "text": "While you're in your Google profile, fill in every field you can: categories, services, attributes, opening hours, photos and a clear description. In the UAE, this is also where many customers find you on maps first, so the effort pays off twice."
+    },
+    {
+      "type": "h2",
+      "text": "Earn mentions on other sites people trust"
+    },
+    {
+      "type": "p",
+      "text": "AI assistants like to see that someone other than you vouches for your business. This is where small businesses can actually beat bigger competitors, because local relevance counts for a lot."
+    },
+    {
+      "type": "p",
+      "text": "Reviews come first. Ask happy customers to leave a Google review, and gently suggest they mention the specific service and area, such as \"great Invisalign consultation in JLT\". Those details give AI assistants something concrete to repeat. Reply to reviews too, as it shows the profile is active."
+    },
+    {
+      "type": "p",
+      "text": "Beyond reviews, look for genuine mentions. A feature in a local community blog, a listing on a respected industry association site, a guest comment in a neighbourhood newsletter, a partnership page with a supplier. A Toronto bakery listed on a local food guide and a wedding vendors directory has far more signals than one that only exists on its own Instagram."
+    },
+    {
+      "type": "p",
+      "text": "Skip anything that feels like buying links or fake reviews. It's against the rules on most platforms, and it tends to backfire."
+    },
+    {
+      "type": "h2",
+      "text": "How to check if ChatGPT already mentions you"
+    },
+    {
+      "type": "p",
+      "text": "This bit is free and takes about twenty minutes. Write down five questions a real customer might ask, the way they'd actually phrase them. Then put them into ChatGPT (with search on), Perplexity, Gemini and Google itself, and note what comes back."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Are you mentioned at all? If not, which competitors are, and what do their sites say that yours doesn't?",
+        "When you are mentioned, are the details right? Wrong hours or an old address usually point to an outdated listing somewhere.",
+        "Which sources are cited? Perplexity and ChatGPT often show links, which tells you exactly which directories or articles matter in your area.",
+        "Ask directly: \"What do you know about [your business name]?\" The answer shows how clearly the web describes you."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Repeat the check every month or two. AI answers change as the tools update and as your content improves, so treat it as a habit, not a one-off. If you'd rather have this set up properly, from site structure to schema to profiles, that's what our [SEO & AI Search Setup](https://www.f21studio.com/services/seo-growth-setup) covers."
+    },
+    {
+      "type": "p",
+      "text": "The simplest first step this week: ask ChatGPT and Perplexity the single question you most want to be the answer to, like \"best physiotherapist in Al Barsha for sports injuries\". Then open your own homepage and check whether that exact service and area appear in plain words near the top. If they don't, rewrite that one paragraph. It's a small fix, and it's the one most businesses never make."
+    }
+  ],
+  "takeaways": [
+    "AI assistants mention businesses they can clearly read about on your own website and see confirmed by other trusted sources.",
+    "Clear service pages, consistent business details and genuine reviews matter more than any special AI trick.",
+    "Start by asking ChatGPT, Perplexity and Google the questions your customers ask, then fix the gaps you find."
+  ],
+  "faq": [
+    {
+      "q": "Can I pay to appear in ChatGPT answers?",
+      "a": "No, there's no paid placement inside ChatGPT's regular answers. Visibility comes from clear website content, consistent listings and trusted mentions across the web."
+    },
+    {
+      "q": "Is AI search optimisation different from normal SEO?",
+      "a": "Mostly it's the same foundation done more carefully. AI tools reward pages that answer questions directly and details that match across sources, so clarity and consistency matter even more than before."
+    },
+    {
+      "q": "How long does it take to show up in AI search results?",
+      "a": "It varies. Fixes to your Google Business Profile and site content can be picked up within weeks, while building reviews and outside mentions is an ongoing process over several months."
+    }
+  ],
+  "sources": [],
+  "image": "/blog/2026-12-09-show-up-in-chatgpt-ai-search-mxgejxhu.jpg"
+}
