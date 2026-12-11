@@ -1,0 +1,156 @@
+{
+  "slug": "2026-12-11-seo-for-therapists-and-clinics",
+  "kind": "guide",
+  "topic": "SEO for therapists and clinics",
+  "title": "SEO for therapists and clinics that brings real enquiries",
+  "description": "How therapists and small clinics can get found on Google: clear service pages, a strong Google Business Profile and content that turns searches into enquiries.",
+  "date": "2026-12-11T20:15:42.589Z",
+  "tags": [
+    "Local SEO",
+    "Healthcare",
+    "Google Business Profile",
+    "Content"
+  ],
+  "imageAlt": "A smartphone on a side table in a counselling room showing a map pin and star rating icons, with armchairs and a plant blurred in the background.",
+  "imagePrompt": "Realistic photo inside a small counselling practice in soft late-afternoon light. In sharp foreground on a low wooden side table, a smartphone shows a map with a single location pin and gold star icons. Behind it, softly blurred, two armchairs, a potted plant and a box of tissues.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "SEO for therapists and clinics comes down to three things. You need a separate, clearly written page for each service you offer, a complete and active Google Business Profile, and regular content that answers the questions patients already type into Google. Get those right and you show up when someone nearby searches \"anxiety therapist near me\" or \"physio for back pain in JLT\", which is exactly when they're ready to book."
+    },
+    {
+      "type": "p",
+      "text": "You don't need hundreds of blog posts or a big agency retainer. Most small practices we see lose enquiries for simple reasons: one vague services page, a half-finished Google profile and a slow website on mobile. Fix those and everything else gets easier."
+    },
+    {
+      "type": "h2",
+      "text": "What should a therapist or clinic website include for SEO?"
+    },
+    {
+      "type": "p",
+      "text": "Picture a dental clinic in Dubai Marina with a single page called \"Our services\" listing twelve treatments in bullet points. Google has no idea which search that page should answer, so it answers none of them well. A patient looking for teeth whitening lands on a wall of text and leaves."
+    },
+    {
+      "type": "p",
+      "text": "The fix is one page per main service. A counsellor might have separate pages for anxiety, couples therapy and grief. A physio clinic might split sports injuries, back pain and post-surgery rehab. Each page talks to one kind of person with one kind of problem."
+    },
+    {
+      "type": "p",
+      "text": "For every service page, check these:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "A heading in the words patients actually search, like \"Couples therapy in Dubai\" rather than \"Relational wellbeing\".",
+        "Two or three short paragraphs on who it's for, what a first session looks like and how long treatment usually takes.",
+        "Practical details: price or a price range if you can share it, session length, languages, online or in person, and insurance where relevant.",
+        "A short FAQ answering the questions you get on WhatsApp every week.",
+        "One clear way to book that's visible on mobile without scrolling: a call button, WhatsApp link or booking form.",
+        "Your name, qualifications and licence details, so both patients and Google can see who's behind the advice."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That last point matters more in health than in most industries. Google holds medical and mental health content to a higher standard, and so do patients. A real photo, a short bio and your credentials go further than any keyword trick. Also check your regulator's rules on advertising and testimonials before adding reviews or outcome claims to your site."
+    },
+    {
+      "type": "h2",
+      "text": "How to set up Google Business Profile for a clinic or private practice"
+    },
+    {
+      "type": "p",
+      "text": "For local searches, your Google Business Profile often matters more than your website. It's the box with the map, the reviews and the call button. Many patients never click through to your site at all. They call straight from there."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pick the most specific primary category, such as Psychotherapist, Physiotherapist or Dental clinic, then add a couple of relevant secondary ones.",
+        "Decide whether you're a storefront or a service-area business. If you see clients online or at home, or don't want your address public, a service-area setup is usually right.",
+        "Add each service with a short description, using the same words as your website.",
+        "Fill in hours, languages, your booking link and accessibility details.",
+        "Upload real photos of your space and team, not stock images.",
+        "If your professional rules allow it, ask happy patients for reviews, and reply to every review without confirming anyone was a patient."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That last one trips up a lot of therapists. You can thank someone for kind words without writing \"glad our sessions helped with your depression\". Keep replies warm and general."
+    },
+    {
+      "type": "p",
+      "text": "Then keep the profile alive. Post an update every week or two, answer questions people leave, and update your hours around holidays like Eid or Christmas. An active profile tells Google the practice is open and real."
+    },
+    {
+      "type": "h2",
+      "text": "What kind of content brings in real patient enquiries?"
+    },
+    {
+      "type": "p",
+      "text": "The posts that bring enquiries are rarely the clever ones. They answer the questions people ask before they're ready to book: \"How do I know if I need therapy?\", \"Is physio covered by insurance in the UAE?\", \"What happens at a first couples session?\". If you hear a question twice a month, it deserves its own page."
+    },
+    {
+      "type": "p",
+      "text": "Write the way you'd answer in clinic. Plain words, a direct answer in the first couple of lines, then the detail. That format also suits AI assistants like ChatGPT and Google's AI Overviews, which increasingly pull short, clear answers from pages like yours and point people back to the source."
+    },
+    {
+      "type": "p",
+      "text": "Consistency beats bursts of effort. For Rahil Therapy, a Persian-speaking psychotherapist in Dubai, we built a daily AI pipeline that writes, illustrates and publishes one article every morning, then shares it to Telegram, where her audience already spends time. The point isn't the AI. It's that useful content appears reliably without eating her evenings."
+    },
+    {
+      "type": "p",
+      "text": "Be honest about the limits, though. AI drafts well, but a clinician should set the topics, check anything clinical and keep the tone right. Careless mental health content can do real harm, and patients notice when something sounds generic."
+    },
+    {
+      "type": "h2",
+      "text": "Does website speed really matter for a clinic?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, mostly because your patients are on phones. Someone searching for a therapist at 11pm won't wait eight seconds for a background video to load. They'll tap back and call the next practice on the list."
+    },
+    {
+      "type": "p",
+      "text": "When we rebuilt the Rahil Therapy site as a fast right-to-left Persian site with clear service pages, page weight dropped from 33MB to 4.7MB. Largest Contentful Paint, roughly the time until the main content appears, went from over 5.2 seconds to 2.6 seconds, and her PageSpeed SEO score rose from about 62 to 92. The full story is in the [Rahil Therapy case study](https://www.f21studio.com/work/rahil-therapy)."
+    },
+    {
+      "type": "p",
+      "text": "Most clinic sites we audit share the same culprits: huge uncompressed photos, sliders, too many plugins and chat widgets that load before anything else. Run your homepage through Google's free PageSpeed Insights tool on mobile. It will show you the worst offenders in a minute."
+    },
+    {
+      "type": "p",
+      "text": "If you'd rather have the service pages, Google profile and tracking set up properly in one go, that's what our [SEO and AI search setup](https://www.f21studio.com/services/seo-growth-setup) covers. Plenty of practices can handle the first round themselves, though."
+    },
+    {
+      "type": "p",
+      "text": "Your first step this week: open your Google Business Profile, check the primary category, add every service you offer with a two-line description and upload five real photos. It takes under an hour, costs nothing, and it's the part of local SEO patients see first."
+    }
+  ],
+  "takeaways": [
+    "Give every main service its own clear page with practical details and one obvious way to book.",
+    "A complete, active Google Business Profile is often where patients find you and call from, so treat it like a second website.",
+    "Regular content that answers real patient questions, written or checked by a clinician, brings enquiries from Google and AI assistants."
+  ],
+  "faq": [
+    {
+      "q": "How long does SEO take for a therapy practice or clinic?",
+      "a": "Improvements to your Google Business Profile can show up within weeks. Service pages and content usually take a few months to build steady traffic, depending on how competitive your area is."
+    },
+    {
+      "q": "Should therapists ask clients for Google reviews?",
+      "a": "It depends on your professional body's rules, as some discourage asking therapy clients for testimonials. Check yours first, and if it's allowed, keep it optional and never confirm in a reply that someone was a client."
+    },
+    {
+      "q": "Does my clinic need a blog for SEO?",
+      "a": "Not at the start. Clear service pages and a complete Google profile come first, then add articles that answer common patient questions once those foundations are in place."
+    }
+  ],
+  "sources": [
+    {
+      "title": "F21 Studio case study: rahil therapy",
+      "publisher": "F21 Studio",
+      "url": "https://www.f21studio.com/work/rahil-therapy"
+    }
+  ],
+  "image": "/blog/2026-12-11-seo-for-therapists-and-clinics-mxjffo2j.jpg"
+}
