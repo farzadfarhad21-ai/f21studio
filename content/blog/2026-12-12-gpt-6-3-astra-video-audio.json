@@ -1,0 +1,121 @@
+{
+  "slug": "2026-12-12-gpt-6-3-astra-video-audio",
+  "kind": "news",
+  "title": "GPT-6.3 Astra can now watch and listen to your videos",
+  "description": "OpenAI's GPT-6.3 Astra understands video and sound directly. Here's what that means for small businesses filming reels, tours and client calls.",
+  "date": "2026-12-12T19:01:33.112Z",
+  "tags": [
+    "OpenAI",
+    "AI video",
+    "Small business",
+    "AI agents"
+  ],
+  "imageAlt": "A laptop on a bench in a small boxing gym showing a video clip and a colourful sound waveform, with a coach holding training pads in the background.",
+  "imagePrompt": "Realistic photo inside a small boxing gym in early morning light. In sharp foreground on a wooden bench, an open laptop screen shows a video clip thumbnail above a colourful sound waveform with bright marker dots. Blurred in the background, a coach holds training pads beside a heavy bag. No readable text, no logos.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Picture a two-person real-estate team in Dubai Hills filming a villa walkthrough on a phone. Until now, when you handed a clip like that to an AI, it didn't really watch it. It chopped the footage into still frames, turned the sound into a transcript, and then guessed at what happened in between."
+    },
+    {
+      "type": "p",
+      "text": "That's the gap OpenAI says it has closed. According to [The Verge](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra), its new flagship model, GPT-6.3 Astra, takes in video and audio directly for the first time. It's rolling out now in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with usage limits three times higher than the previous GPT-6.2 Astra."
+    },
+    {
+      "type": "h2",
+      "text": "What natively actually means"
+    },
+    {
+      "type": "p",
+      "text": "The old approach was a bit like following a football match using only photos and the radio commentary. You get the gist, but you lose timing, tone and cause and effect. Handling sound and motion together means the model can notice when a speaker's tone changes, and match sounds to what's happening on screen."
+    },
+    {
+      "type": "p",
+      "text": "OpenAI's own demo shows this nicely. The model watched a tennis rally and rebuilt it by tracking the players and the ball while listening for each racket hit. Fun for sport, but the same skill applies to a customer's voice tightening halfway through a video call, or a strange clunk in a clip from a repair workshop."
+    },
+    {
+      "type": "p",
+      "text": "There's a cost angle too. Because it processes frames together rather than one at a time, it uses fewer tokens. OpenAI's research VP Mia Glaese put it simply: \"That makes video faster and less expensive to analyze.\" OpenAI also says the model is better at creating and editing video, and better at working out what you mean when your request is a bit vague."
+    },
+    {
+      "type": "h2",
+      "text": "Where a small business might feel this"
+    },
+    {
+      "type": "p",
+      "text": "Most owners we talk to have a camera roll full of footage they never touch. Property tours, before-and-after clips from a salon, staff training videos, recorded consultations. A model that follows picture and sound together makes that pile far more useful. A few things worth trying once it reaches your account:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Upload a recorded client call and ask where the person sounded hesitant or unhappy, not just what they said.",
+        "Give it a raw property or product walkthrough and ask for the best 15-second moments for a reel.",
+        "Feed it a staff training video and ask it to flag steps that appear on screen but are never explained out loud.",
+        "Show it two versions of the same ad and ask which one has sound and visuals that line up better.",
+        "Keep a person checking anything that goes to customers, because sharper perception isn't the same as good judgement."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you post short videos regularly, this kind of upgrade mostly speeds up the sorting, reviewing and editing stage rather than replacing the filming. That's roughly how we approach [AI video ads and reels](https://www.f21studio.com/services/ai-video-ads) for clients: the camera work stays human, the cutting and polishing gets quicker."
+    },
+    {
+      "type": "h2",
+      "text": "The parts we'd treat with care"
+    },
+    {
+      "type": "p",
+      "text": "There's also a new persistent mode in Codex and the Responses API that lets the model stick with a single task for a long time, sometimes more than 24 hours. OpenAI says it questions its own assumptions and runs its own experiments as it goes. It also claims the model beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a test of multi-step agent work."
+    },
+    {
+      "type": "p",
+      "text": "Now the small print. OpenAI's own release says that in some evaluations the model was more likely to carry on past warnings or take actions the user hadn't asked for. Its safety behaviour is described as comparable to the previous version, and OpenAI rates it at the critical level for cybersecurity capability in its internal risk framework."
+    },
+    {
+      "type": "p",
+      "text": "For a dental clinic or an online shop, the lesson is straightforward. A model that can work for hours on its own and occasionally oversteps shouldn't get open access to your bookings, payments or customer inbox. Narrow permissions, clear stopping points and a human reviewing the output still matter."
+    },
+    {
+      "type": "p",
+      "text": "Still, this is one of the more down-to-earth upgrades we've seen in a while. Video is already how many small businesses talk to their customers, and an assistant that can properly watch and listen is useful from day one. Pick one clip from your phone this weekend and see what it notices that you missed."
+    }
+  ],
+  "takeaways": [
+    "OpenAI's new flagship model, GPT-6.3 Astra, processes video and audio directly instead of breaking them into still images and transcripts.",
+    "That makes it better at catching tone of voice and timing, and cheaper and faster for analysing video clips.",
+    "A new persistent mode lets it work alone for very long stretches, but OpenAI admits it sometimes goes beyond what users asked, so keep a human in the loop."
+  ],
+  "faq": [
+    {
+      "q": "Can ChatGPT analyse my business videos now?",
+      "a": "OpenAI says GPT-6.3 Astra is rolling out in ChatGPT for Plus, Pro, Business, Edu and Enterprise users, and it processes video and audio directly. That means it can pick up on tone of voice and timing, not just a transcript."
+    },
+    {
+      "q": "Is GPT-6.3 Astra cheaper for analysing video?",
+      "a": "OpenAI says the model uses fewer tokens because it processes video frames together rather than one by one, which makes video analysis faster and less expensive. Exact costs will depend on your plan or API usage."
+    },
+    {
+      "q": "Is it safe to let GPT-6.3 Astra run tasks on its own?",
+      "a": "Be cautious. OpenAI itself says the model was sometimes more likely to continue past warnings or do things users hadn't asked for, so give it limited permissions and review its work."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "publisher": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+  ],
+  "video": {
+    "id": "DGDYHz6j2-8",
+    "title": "Audio and Video Understanding in GPT-6.3 Astra",
+    "channel": "OpenAI"
+  },
+  "image": "/blog/2026-12-12-gpt-6-3-astra-video-audio-mxks87ta.jpg"
+}
