@@ -1,0 +1,149 @@
+{
+  "slug": "2026-12-18-ai-reels-instagram-small-business",
+  "kind": "guide",
+  "topic": "AI reels for Instagram small business",
+  "title": "How to make AI reels for Instagram as a small business",
+  "description": "A simple weekly system for small teams to publish Instagram reels with AI doing the scripting, editing and captions, plus what still needs a human touch.",
+  "date": "2026-12-18T10:08:39.453Z",
+  "tags": [
+    "Instagram reels",
+    "AI video",
+    "Social media",
+    "Small business marketing"
+  ],
+  "imageAlt": "A smartphone on a small tripod recording a worker polishing a dark car bonnet inside a small car detailing garage.",
+  "imagePrompt": "Realistic photo inside a small car detailing garage in bright late-morning light. In sharp foreground, a smartphone on a compact tripod films a worker's gloved hand polishing a glossy dark car bonnet with a microfibre cloth. Phone screen shows a simple recording frame with coloured icons. Soft-focus garage background, one person only.",
+  "readingMinutes": 5,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Yes, a small team can publish Instagram reels every week with AI doing most of the work. The trick is to let AI handle the slow parts, like ideas, scripts, cutting clips, subtitles, captions and resizing, while you supply the one thing it can't fake: real footage of your business, your products and your people."
+    },
+    {
+      "type": "p",
+      "text": "In practice that means one short filming session a week, a reusable template and an AI-assisted edit that turns raw clips into three reels. For most owners that's an hour or two of their own time, not a lost afternoon. Fully AI-generated video with no real footage has its uses, but for everyday Instagram it tends to look like stock, and people scroll past."
+    },
+    {
+      "type": "h2",
+      "text": "Can AI make Instagram reels on its own?"
+    },
+    {
+      "type": "p",
+      "text": "Picture a dental clinic in Dubai Marina asking an AI tool for a reel about teeth whitening. It'll get something polished: smooth clips, a friendly voiceover, neat captions. It'll also look exactly like the reel every other clinic posted that week. Nobody recognises the chair, the receptionist or the view from the window, so nobody feels anything."
+    },
+    {
+      "type": "p",
+      "text": "AI video has got genuinely good, and it's handy for animated explainers, product mock-ups and ad variations you want to test quickly. But Instagram runs on familiarity. Your followers want the bakery's actual croissants and the actual person behind the counter. So we treat AI as the writer and the editor, not the camera."
+    },
+    {
+      "type": "h2",
+      "text": "A weekly AI reel workflow for a small team"
+    },
+    {
+      "type": "p",
+      "text": "Here's the rhythm we suggest to owners who have no social media person and very little time. It works for a café in Jumeirah just as well as a bakery in Toronto."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Monday, 10 minutes: ask an AI assistant for five reel ideas based on this week, such as a new product, a question customers keep asking, or a behind-the-scenes moment. Pick three.",
+        "Same day: ask it to write a short hook and a three-shot list for each idea. The hook matters most, because the first second decides whether anyone keeps watching.",
+        "Midweek, 30 to 45 minutes: film the shots on your phone, held vertically, in good light. Clips of three to five seconds are plenty.",
+        "Drop the clips into an editing app with AI features. Let it trim pauses, add auto-subtitles, suggest music and resize for Reels and Stories.",
+        "Ask the AI for a caption, a few hashtag options and an Arabic or French version if your customers need one.",
+        "Watch every reel once before it goes out. Fix names, prices and anything the subtitles misheard.",
+        "Schedule all three in Meta Business Suite so they post across the week without you thinking about it."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That's the whole system. Three reels, one filming session, and no more staring at a blank screen at 9pm wondering what to post."
+    },
+    {
+      "type": "h2",
+      "text": "How to turn product details into a reel automatically"
+    },
+    {
+      "type": "p",
+      "text": "Once the weekly habit sticks, the next step is to stop repeating the same edits by hand. This pays off most for businesses with lots of similar items: properties, cars, menu dishes, products."
+    },
+    {
+      "type": "p",
+      "text": "We built this for [Khodro Dubai](https://www.f21studio.com/work/khodro-dubai), a brand that imports cars from Dubai to Iran. Their team sends one car's details to a Telegram bot, and from that single message the system creates a listing page on the website, a short video reel and a social post. Nobody opens an editing app. The same project runs a daily AI writer that has published 73 buying guides, so the website and the social content keep feeding each other."
+    },
+    {
+      "type": "p",
+      "text": "A two-person real-estate team could do the same with property listings: photos and key facts in, a reel and caption out. An online shop could do it for every new product. It takes some building up front, but after that each new item arrives with its own video and almost no extra effort."
+    },
+    {
+      "type": "h2",
+      "text": "How to stop AI reels looking generic"
+    },
+    {
+      "type": "p",
+      "text": "You can usually spot an AI reel by its voice. Same cheerful tone, same recycled hook, same background music. A few simple rules keep yours sounding like you."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use real footage for most of every reel, even if it's just your hands at work.",
+        "Give the AI examples of how you actually talk: old captions, WhatsApp replies to customers, the way you explain things at the counter.",
+        "Record your own voiceover where you can. AI voices are fine for subtitled explainers, less so for a personal brand.",
+        "Tell the AI which hooks and phrases you never want to see.",
+        "Keep one look: the same font, colours and opening frame every time. A template handles this for you.",
+        "Check facts on every reel. AI will happily invent an opening time or a price."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Trust beats polish. Khodro's site is built around a refundable deposit and a clear six-step process, because buyers sending money across borders need reassurance. Your reels can do the same job: show the process, show the people and answer the worrying question before anyone asks it."
+    },
+    {
+      "type": "h2",
+      "text": "Should you make AI reels yourself or get help?"
+    },
+    {
+      "type": "p",
+      "text": "If you're posting a few reels a week, do it yourself with off-the-shelf apps. The workflow above costs you a bit of time and a couple of app subscriptions, and you'll learn what your audience actually responds to."
+    },
+    {
+      "type": "p",
+      "text": "Getting help makes sense when you want volume or automation: reels generated from your catalogue or listings, several ad versions for paid campaigns, or a pipeline that keeps running while you're busy with customers. That's the kind of setup we build in our [AI video ads and reels](https://www.f21studio.com/services/ai-video-ads) work."
+    },
+    {
+      "type": "p",
+      "text": "Whichever route you take, be honest about consistency. Most small accounts don't stall because the reels are bad. They stall because posting stops in week three. Choose the system you'll actually keep running."
+    },
+    {
+      "type": "p",
+      "text": "This week, try one thing. Open any AI assistant, describe your business in three sentences, and ask for five reel ideas with a hook and a three-shot list for each. Film the best one on your phone tomorrow, add auto-subtitles and post it. One real reel beats a perfect plan."
+    }
+  ],
+  "takeaways": [
+    "Let AI handle ideas, scripts, editing, subtitles and captions, but film real footage of your business yourself.",
+    "One short filming session a week can become three ready-to-post reels with a simple template and an AI editing app.",
+    "Businesses with many similar items, like listings or products, can automate a reel for each new item once the habit works."
+  ],
+  "faq": [
+    {
+      "q": "Do AI-edited reels get less reach on Instagram?",
+      "a": "Using AI to edit, subtitle or caption your reels isn't something you need to worry about. Meta may label content that is heavily AI-generated, but reach mostly depends on whether people watch, save and share, which is why real footage and a strong first second matter more than the tools."
+    },
+    {
+      "q": "How long should a small business reel be?",
+      "a": "Shorter is usually safer. We generally aim for 10 to 30 seconds, long enough to show one clear idea and short enough that people watch to the end."
+    },
+    {
+      "q": "Can AI make Instagram reels in Arabic?",
+      "a": "Yes, most AI writing tools can draft Arabic captions and subtitles, and some can produce Arabic voiceovers. Have a native speaker check them before posting, especially for dialect and tone."
+    }
+  ],
+  "sources": [
+    {
+      "title": "F21 Studio case study: khodro dubai",
+      "publisher": "F21 Studio",
+      "url": "https://www.f21studio.com/work/khodro-dubai"
+    }
+  ],
+  "image": "/blog/2026-12-18-ai-reels-instagram-small-business-mxsttxek.jpg"
+}
