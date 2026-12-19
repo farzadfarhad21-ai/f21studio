@@ -1,0 +1,128 @@
+{
+  "slug": "2026-12-19-chatgpt-marketing-plugin-small-business",
+  "kind": "news",
+  "title": "ChatGPT's new Marketing plugin, explained for owners",
+  "description": "OpenAI's new Marketing plugin links ChatGPT to tools like Canva, HubSpot and Slack to plan campaigns. Here's what it means if you do your own marketing.",
+  "date": "2026-12-19T09:43:00.547Z",
+  "tags": [
+    "ChatGPT",
+    "Marketing",
+    "Small business",
+    "AI tools"
+  ],
+  "imageAlt": "A laptop on a florist's workbench showing colourful marketing campaign cards with an email icon, flower photos, a video button and a chart, with a florist arranging roses in the background.",
+  "imagePrompt": "Realistic photo inside a small flower shop in soft morning light. In sharp foreground on a wooden workbench, an open laptop shows colourful campaign cards: an envelope icon, bouquet photo tiles, a video play button and a simple bar chart. Behind, slightly blurred, a florist trims roses beside buckets of fresh flowers. No text or logos.",
+  "readingMinutes": 3,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "OpenAI has launched ChatGPT for Marketing, built around a new Marketing plugin. You connect ChatGPT to the tools you already use, point it at your brand guidelines, customer research and past campaigns, and it helps you plan, create and measure a campaign from a single starting idea."
+    },
+    {
+      "type": "p",
+      "text": "There's a line in the announcement that will land with anyone running a small business. OpenAI writes that marketers have \"learned to edit our ambition to fit our resources.\" If you're a two-person real-estate team doing your own Instagram on Sunday nights, you know exactly what that feels like."
+    },
+    {
+      "type": "h2",
+      "text": "What the plugin actually does"
+    },
+    {
+      "type": "p",
+      "text": "ChatGPT writing an email isn't news. The difference here is context. When you set it up, you show it where your material lives: voice guides, templates, design files, research notes. Each time you use the plugin, it pulls that context in so the work stays consistent and on brand."
+    },
+    {
+      "type": "p",
+      "text": "This happens in what OpenAI calls a marketing Space. You tell ChatGPT where to look, it shows you what it found, and you choose what to save for future projects. That review step matters. You stay the editor, not the bystander."
+    },
+    {
+      "type": "p",
+      "text": "One example in the [OpenAI announcement](https://openai.com/index/market-beyond-your-means) has ChatGPT comparing customer interview notes with public reviews, then showing where they disagree and linking each finding back to its source. For a clinic sitting on a pile of Google reviews and patient feedback forms, that's a genuinely useful job most owners never get round to."
+    },
+    {
+      "type": "h2",
+      "text": "A very long list of connected tools"
+    },
+    {
+      "type": "p",
+      "text": "OpenAI names a lot of partner apps. Some you'll know already: Canva, Figma, Adobe Creative Cloud, Notion, Slack, Dropbox, HubSpot, CapCut, Asana and monday.com. Others are more specialist, like Ahrefs for search data, SurveyMonkey for surveys, Suno for soundtracks, and Lovable or Replit for mocking up a landing page."
+    },
+    {
+      "type": "p",
+      "text": "The pitch is that one thread can take you from a question about your audience to a brief, ad concepts, a shorter video cut and email drafts, then back again after launch to see which channels brought people in. OpenAI is clear these are illustrative examples and that app access depends on your setup and permissions. Availability also varies by plan, region and workspace settings, so check before you plan your week around it."
+    },
+    {
+      "type": "h2",
+      "text": "Useful, or just a shiny demo?"
+    },
+    {
+      "type": "p",
+      "text": "Our honest take: it's most useful to businesses that already have something written down. If your brand voice lives only in your head, the plugin has nothing to draw on. Vague inputs give you polished but vague outputs."
+    },
+    {
+      "type": "p",
+      "text": "It also won't make a campaign good by itself. A bakery in Toronto still needs a real reason for people to care about the new sourdough. What this does well is shrink the grind between idea and first draft, which is exactly where most small-business campaigns quietly die."
+    },
+    {
+      "type": "p",
+      "text": "And be selective. A shop owner doesn't need twenty connectors. Two or three tools you open every day will do more than a dozen you set up once and forget. OpenAI's own story about a small wealth firm, [Abundance Wealth Counselors](https://openai.com/business/customer-stories/abundance-wealth-counselors), makes a similar point: the wins came from automating paperwork and building tools for specific jobs."
+    },
+    {
+      "type": "h2",
+      "text": "A sensible way to try it"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Write a one-page brand note first: who you serve, how you sound, and a few words you'd never use. Keep it somewhere the plugin can read.",
+        "Gather two or three past pieces that worked, like an email that got replies or a post that filled your booking slots. These become its examples.",
+        "Start with research, not content. Ask it to compare what customers say in reviews with what your website claims.",
+        "Connect only the tools you already use, such as Canva or HubSpot, and only if they're available on your plan.",
+        "Pick one small campaign, say a January offer, run it end to end, and judge the result as harshly as you would a freelancer's work."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you'd rather have this kind of pipeline built around your business and tested properly, that's what our [AI content automation](https://www.f21studio.com/services/ai-content-automation) work is for."
+    },
+    {
+      "type": "p",
+      "text": "Think of the last idea you shelved because there wasn't time. A dental clinic in Dubai Marina that wanted a proper welcome email series for new patients. A florist who meant to film something for every season. That shelved idea is the best place to test this first."
+    }
+  ],
+  "takeaways": [
+    "OpenAI's new Marketing plugin connects ChatGPT to your existing tools and learns from your brand guidelines, research and past campaigns.",
+    "It works best if your brand voice and best past work are already written down somewhere it can read.",
+    "Start with one small campaign and a couple of tools you already use, and check availability on your plan first."
+  ],
+  "faq": [
+    {
+      "q": "Do I need a paid ChatGPT plan to use the Marketing plugin?",
+      "a": "OpenAI says availability varies by plan, region and workspace settings. Check the ChatGPT Help Center or your account settings to see whether it's available to you."
+    },
+    {
+      "q": "Can ChatGPT keep my marketing on brand?",
+      "a": "That's the main idea behind the plugin. You point it to your brand guidelines, templates and past campaigns, and it pulls that context into each piece of work, though you should still review everything before it goes out."
+    },
+    {
+      "q": "Which apps does the ChatGPT Marketing plugin connect to?",
+      "a": "OpenAI lists partner tools including Canva, Figma, Adobe Creative Cloud, Notion, Slack, Dropbox, HubSpot, CapCut, Asana and SurveyMonkey, among others. Access depends on your setup and permissions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Market beyond your means",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    }
+  ],
+  "video": {
+    "id": "3ZQbp3FMCyA",
+    "title": "ChatGPT for Marketing | Market beyond your means",
+    "channel": "OpenAI"
+  }
+}
